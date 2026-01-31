@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Android Helper</title>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
     <style>
-        /* CSS для Android сайта с зеленой палитрой */
+        /* CSS для Android сайта на русском с зеленой палитрой */
 * {
     margin: 0;
     padding: 0;
@@ -73,6 +73,14 @@ h2 {
 h3 {
     font-size: 1.6rem;
     color: #a5d6a7;
+}
+
+h4 {
+    font-size: 1.3rem;
+    color: #81c784;
+    margin: 1.5rem 0 1rem 0;
+    padding-left: 10px;
+    border-left: 3px solid #81c784;
 }
 
 p {
@@ -184,7 +192,7 @@ pre, code {
     content: '🔒';
 }
 
-.android-btn[href*="browser"]::before,
+.android-btn[href*="браузер"]::before,
 .android-btn[href*="firefox"]::before {
     content: '🌐';
 }
@@ -209,8 +217,8 @@ pre, code {
     content: '🔓';
 }
 
-.android-btn[href*="tutorial"]::before,
-.android-btn[href*="guide"]::before {
+.android-btn[href*="руководство"]::before,
+.android-btn[href*="инструкция"]::before {
     content: '📖';
 }
 
@@ -227,8 +235,8 @@ pre, code {
     content: '📸';
 }
 
-.android-btn[href*="bio"]::before,
-.android-btn[href*="creator"]::before {
+.android-btn[href*="биография"]::before,
+.android-btn[href*="автор"]::before {
     content: '👤';
 }
 
@@ -353,6 +361,25 @@ pre, code {
     color: #ffcc80;
 }
 
+/* Список инструкций */
+.instruction-list {
+    margin: 15px 0 15px 25px;
+    color: #e8f5e9;
+}
+
+.instruction-list li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    position: relative;
+}
+
+.instruction-list li::before {
+    content: '▶';
+    position: absolute;
+    left: -20px;
+    color: #4caf50;
+}
+
 /* Эмодзи для заголовков секций */
 #google-section h2::before {
     content: '🔍 ';
@@ -456,11 +483,11 @@ hr {
             <p><strong>Вы спросите в чем суть этого файла? А я сам не ебу нахуя я сделал это</strong></p>
         </div>
         
-        <!-- Google Services -->
+        <!-- Сервисы Google -->
         <div class="section-block" id="google-section">
-            <h2>Google Services</h2>
+            <h2>Сервисы Google</h2>
             <div class="btn-group">
-                <a href="https://fs193.tbx.su/files10/2416589_93eaf4/com.android.vending_49.6.19-29_0_pr_852385486-84961920.apk" 
+                <a href="https://fs278.tbx.su/files10/2416589_93eaf4/com.android.vending_49.6.19-29_0_pr_852385486-84961920.apk" 
                    class="android-btn">
                     Google Play (.apk)
                 </a>
@@ -471,9 +498,9 @@ hr {
             </div>
         </div>
         
-        <!-- VPNs -->
+        <!-- VPN -->
         <div class="section-block" id="vpn-section">
-            <h2>VPNs</h2>
+            <h2>VPN сервисы</h2>
             <div class="btn-group">
                 <a href="https://github.com/Happ-proxy/happ-android/releases/latest/download/Happ.apk" 
                    class="android-btn vpn-btn">
@@ -486,9 +513,9 @@ hr {
             </div>
         </div>
         
-        <!-- Browsers -->
+        <!-- Браузеры -->
         <div class="section-block" id="browsers-section">
-            <h2>Browsers</h2>
+            <h2>Браузеры</h2>
             <div class="btn-group">
                 <a href="https://fs293.tbx.su/files10/2410331_99bb66/org.mozilla.firefox-2016136263.apk" 
                    class="android-btn">
@@ -497,9 +524,9 @@ hr {
             </div>
         </div>
         
-        <!-- Messengers -->
+        <!-- Мессенджеры -->
         <div class="section-block" id="messengers-section">
-            <h2>Messengers</h2>
+            <h2>Мессенджеры</h2>
             <div class="btn-group">
                 <a href="https://telegram.org/dl/android/apk" 
                    class="android-btn">
@@ -512,9 +539,9 @@ hr {
             </div>
         </div>
         
-        <!-- Flashing Firmware -->
+        <!-- Прошивка и рутирование -->
         <div class="section-block" id="flashing-section">
-            <h2>Flashing Firmware</h2>
+            <h2>Прошивка и рутирование</h2>
             <div class="btn-group">
                 <a href="https://github.com/topjohnwu/Magisk/releases/download/v30.6/Magisk-v30.6.apk" 
                    class="android-btn root-btn">
@@ -527,70 +554,80 @@ hr {
             </div>
         </div>
         
-        <!-- Tutorials -->
+        <!-- Руководства -->
         <div class="section-block" id="tutorials-section">
-            <h2>Tutorials</h2>
+            <h2>Руководства</h2>
             
-            <!-- Unlocking bootloader -->
-            <h3>🔓 Unlocking bootloader</h3>
+            <!-- Разблокировка загрузчика -->
+            <h3>🔓 Разблокировка загрузчика</h3>
             
             <!-- Google Pixel -->
             <div class="info-block">
                 <h4>📸 Google Pixel</h4>
-                <p>1. Turn on OEM unlocking in Developer Options</p>
+                <ul class="instruction-list">
+                    <li>1. Включите "Разблокировка загрузчика" в Настройках разработчика</li>
+                    <li>2. Перезагрузите телефон в режим загрузчика (bootloader)</li>
+                </ul>
                 <div class="command-block">
-                    <p>2. Reboot to bootloader:</p>
+                    <p>Команды ADB:</p>
                     <p><code>adb reboot bootloader</code></p>
-                    <p>3. Unlock bootloader:</p>
-                    <p><code>fastboot flashing unlock</code> or <code>fastboot oem unlock</code></p>
+                    <p><code>fastboot flashing unlock</code> или <code>fastboot oem unlock</code></p>
                 </div>
-                <p>4. Press "Yes" on your phone</p>
+                <ul class="instruction-list">
+                    <li>3. Нажмите "Да" на телефоне для подтверждения</li>
+                </ul>
             </div>
             
             <!-- Xiaomi -->
             <div class="info-block">
                 <h4>📱 Xiaomi</h4>
-                <p>1. Link your phone with Mi Account in Developer Options</p>
-                <p>2. Download unlock tool: 
-                    <a href="https://miuirom.xiaomi.com/rom/u1106245679/7.6.727.43/miflash_unlock_en_7.6.727.43.zip" 
-                       class="android-btn archive-btn tutorial-btn">
-                        Mi Unlock (.zip)
-                    </a>
-                </p>
+                <ul class="instruction-list">
+                    <li>1. Привяжите телефон к аккаунту Mi в Настройках разработчика</li>
+                    <li>2. Скачайте инструмент разблокировки:
+                        <a href="https://miuirom.xiaomi.com/rom/u1106245679/7.6.727.43/miflash_unlock_en_7.6.727.43.zip" 
+                           class="android-btn archive-btn tutorial-btn">
+                            Mi Unlock (.zip)
+                        </a>
+                    </li>
+                </ul>
                 <div class="command-block">
-                    <p>3. Reboot to bootloader:</p>
+                    <p>Команда ADB:</p>
                     <p><code>adb reboot bootloader</code></p>
                 </div>
-                <p>4. Click "Unlock" in Mi Unlock tool</p>
+                <ul class="instruction-list">
+                    <li>3. Нажмите "Разблокировать" в программе Mi Unlock</li>
+                </ul>
             </div>
             
             <!-- Samsung -->
             <div class="info-block">
-                <h4>📲 Samsung (with home button)</h4>
-                <p>1. Turn on OEM unlocking in Developer Options</p>
-                <p>2. Turn off your device</p>
-                <p>3. Hold Volume- and Home button until phone turns on</p>
-                <p>4. Press Volume Up to confirm unlocking</p>
+                <h4>📲 Samsung (с кнопкой Home)</h4>
+                <ul class="instruction-list">
+                    <li>1. Включите "Разблокировка загрузчика" в Настройках разработчика</li>
+                    <li>2. Выключите устройство</li>
+                    <li>3. Зажмите кнопки Volume- и Home пока телефон не включится</li>
+                    <li>4. Нажмите Volume Up для подтверждения разблокировки</li>
+                </ul>
             </div>
         </div>
         
-        <!-- Biography -->
+        <!-- Биография автора -->
         <div class="section-block">
-            <h2>About Creator</h2>
+            <h2>Об авторе</h2>
             <div class="btn-group">
                 <a href="https://bio-tikara.vercel.app" 
                    class="android-btn">
-                    Biography of the website creator
+                    Биография создателя сайта
                 </a>
             </div>
         </div>
         
         <!-- Важное предупреждение -->
         <div class="warning-block">
-            <h3>⚠️ Important Notice</h3>
-            <p><strong>All direct download links are provided as-is!</strong></p>
-            <p>You are responsible for your device!</p>
-            <p>Everything you do is at your own risk!</p>
+            <h3>Важное предупреждение</h3>
+            <p><strong>Разблокировка загрузчика (bootloader) может привести к непоправимым проблемам на устройстве, а также сбросит все данные на устройстве!</strong></p>
+            <p>Я <strong>не несу ответвенность</strong> за ваше устройство!</p>
+            <p>Всё что вы делаете - на ваш собственный страх и риск!</p>
         </div>
         
     </div>
@@ -617,13 +654,13 @@ hr {
                 if (href.includes('.zip') || text.includes('.zip')) {
                     link.classList.add('archive-btn');
                 }
-                if (href.includes('vpn') || href.includes('happ') || href.includes('v2ray')) {
+                if (href.includes('vpn') || href.includes('happ') || href.includes('v2ray') || text.includes('vpn')) {
                     link.classList.add('vpn-btn');
                 }
-                if (href.includes('magisk') || href.includes('ladb') || href.includes('root')) {
+                if (href.includes('magisk') || href.includes('ladb') || href.includes('root') || text.includes('рутирование')) {
                     link.classList.add('root-btn');
                 }
-                if (href.includes('tutorial') || href.includes('unlock') || text.includes('guide') || text.includes('tutorial')) {
+                if (href.includes('unlock') || text.includes('руководство') || text.includes('инструкция')) {
                     link.classList.add('tutorial-btn');
                 }
             });
